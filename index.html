@@ -1,0 +1,2281 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta name="msvalidate.01" content="B29E795B2C2F479FF0B80FB6617F5998" />
+  <!-- Standard favicon -->
+  <link href="favicon.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="favicon.png" rel="icon" sizes="16x16" type="image/png"/>
+  <!-- ICO fallback for older browsers -->
+  <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+  <!-- Apple Touch Icon (for iOS home screen) -->
+  <link href="favicon.png" rel="apple-touch-icon"/>
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link href="styles.css" rel="stylesheet">
+   <!-- Font Awesome CDN -->
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+   <!-- Google Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Nunito+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+   <!-- AOS CSS -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+   <!-- Typed.js -->
+   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12">
+   </script>
+   <!-- Include Alpine.js -->
+   <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js">
+   </script>
+   <!-- EmailJS SDK -->
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+   </script>
+   <script src="https://cdn.tailwindcss.com">
+   </script>
+   <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1E2BBF",
+            secondary: "#2352D9",
+            accent: "#23C8E0",
+          },
+          fontFamily: {
+            heading: ["Montserrat", "sans-serif"],
+            body: ["Nunito Sans", "sans-serif"],
+          }
+        }
+      }
+    }
+   </script>
+  </link>
+  <meta content="Assistary provides expert Virtual Assistant and Data Annotation services to help businesses scale with efficiency, precision, and support." name="description"/>
+  <meta content="virtual assistant, data annotation, AI support, business productivity, remote assistant, managed services, Assistary" name="keywords"/>
+  <meta content="Assistary Group" name="author"/>
+  <meta content="Assistary - Virtual Assistant &amp; Data Annotation Services" property="og:title"/>
+  <meta content="Scale your business with expert Virtual Assistant and Data Annotation services tailored for AI companies and startups." property="og:description"/>
+  <meta content="https://assistarygroup.com/assets/hero_img.png" property="og:image"/>
+  <meta content="https://assistarygroup.com" property="og:url"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <script type="application/ld+json">
+   {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Assistary Group",
+  "url": "https://assistarygroup.com",
+  "logo": "https://assistarygroup.com/assets/logo3.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+254111691147",
+    "contactType": "customer service",
+    "email": "info@assistarygroup.com"
+  }
+}
+  </script>
+  <title>
+   Assistary — Expert Data Annotation &amp; Virtual Assistant Services
+  </title>
+  <meta content="Assistary provides professional Data Annotation and Virtual Assistant services to help businesses scale efficiently. Serving clients worldwide, especially across the USA." name="description"/>
+  <meta content="Data Annotation, Virtual Assistant, Administrative Support, Outsourcing, Business Assistance, Remote Help, USA" name="keywords"/>
+  <meta content="Assistary — Expert Data Annotation &amp; Virtual Assistant Services" property="og:title"/>
+  <meta content="Scale your business with Assistary's professional Data Annotation and Virtual Assistant solutions." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <meta content="https://assistarygroup.com/" property="og:url"/>
+  <meta content="https://assistarygroup.com/assets/logo3.png" property="og:image"/>
+  <link href="https://assistarygroup.com/" rel="canonical"/>
+  <script type="application/ld+json">
+   {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Assistary",
+        "url": "https://assistarygroup.com",
+        "logo": "https://assistarygroup.com/assets/logo3.png",
+        "sameAs": [],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "info@assistarygroup.com",
+            "contactType": "Customer Support"
+        },
+        "description": "Assistary provides global Data Annotation and Virtual Assistant services to streamline business operations."
+    }
+  </script>
+  <!-- JSON-LD: Service descriptions (helps AI engines understand offerings) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://assistarygroup.com/#service1",
+      "name": "Data Annotation",
+      "description": "Accurate image, text, and video annotation services to support AI and machine learning projects.",
+      "provider": { "@id": "https://assistarygroup.com/" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://assistarygroup.com/#service2",
+      "name": "Virtual Assistant Services",
+      "description": "Managed virtual assistant services for administrative tasks, customer support, and scheduling.",
+      "provider": { "@id": "https://assistarygroup.com/" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://assistarygroup.com/#service3",
+      "name": "Administrative Support",
+      "description": "Comprehensive administrative support including email management, calendar handling, and workflow optimization.",
+      "provider": { "@id": "https://assistarygroup.com/" }
+    }
+  ]
+}
+</script>
+ </head>
+ <body class="font-body text-gray-800">
+  <!-- Navigation Bar -------------------------------------------------------------------------------------------------------------->
+  <header class="fixed w-full bg-white shadow z-50 transition-all duration-300" id="main-header">
+   <nav class="container mx-auto flex justify-between items-center py-4 px-6" role="navigation">
+    <!-- Logo -->
+    <div class="flex items-center space-x-2">
+     <a aria-label="" href="index.html">
+      <img alt="Assistary Logo" class="h-10 w-auto" loading="lazy" src="assets/logo3.png"/>
+     </a>
+    </div>
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex space-x-4 lg:space-x-8 font-heading">
+     <li>
+      <a aria-label="Home" class="nav-link hover:text-accent" href="#home">
+       Home
+      </a>
+     </li>
+     <li>
+      <a aria-label="About Us" class="nav-link hover:text-accent" href="#about">
+       About Us
+      </a>
+     </li>
+     <li>
+      <a aria-label="Our Services" class="nav-link hover:text-accent" href="#services">
+       Our Services
+      </a>
+     </li>
+     <li>
+      <a aria-label="Pricing Plan" class="nav-link hover:text-accent" href="#quote">
+       Pricing Plan
+      </a>
+     </li>
+     <li>
+      <a aria-label="Contact" class="nav-link hover:text-accent" href="#contact">
+       Contact
+      </a>
+     </li>
+    </ul>
+    <!-- Hamburger Button -->
+    <button aria-expanded="false" aria-label="Toggle menu" class="md:hidden focus:outline-none" id="menu-toggle">
+     <!-- Icon (Hamburger) -->
+     <svg class="h-7 w-7" fill="none" id="menu-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      </path>
+     </svg>
+     <!-- Icon (X for close) -->
+     <svg class="h-7 w-7 hidden" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      </path>
+     </svg>
+    </button>
+   </nav>
+   <!-- Mobile Menu -->
+   <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white shadow-md md:hidden" id="mobile-menu">
+    <ul class="flex flex-col p-4 space-y-4 font-heading">
+     <li>
+      <a aria-label="Home" class="nav-link hover:text-accent" href="#home">
+       Home
+      </a>
+     </li>
+     <li>
+      <a aria-label="About Us" class="nav-link hover:text-accent" href="#about">
+       About Us
+      </a>
+     </li>
+     <li>
+      <a aria-label="Our Services" class="nav-link hover:text-accent" href="#services">
+       Our Services
+      </a>
+     </li>
+     <li>
+      <a aria-label="Pricing Plan" class="nav-link hover:text-accent" href="#quote">
+       Pricing Plan
+      </a>
+     </li>
+     <li>
+      <a aria-label="Contact" class="nav-link hover:text-accent" href="#contact">
+       Contact
+      </a>
+     </li>
+    </ul>
+   </div>
+  </header>
+  <!-- Hero Section ------------------------------------------------------------------------------------------------------------>
+<section class="relative min-h-[100vh] flex items-center bg-black text-white" id="home">
+<!-- Background Image -->
+<div class="absolute inset-0">
+<img alt="Hero Background" class="w-full h-full object-cover opacity-80" src="assets/hero_img.png"/>
+<div class="absolute inset-0 bg-black bg-opacity-50"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10 max-w-7xl mx-auto px-8 lg:px-24 w-full flex items-center">
+<div class="grid grid-cols-1 md:grid-cols-2 items-center w-full">
+<!-- Left Column: Text -->
+<div class="text-left max-w-lg">
+<h1 class="text-3xl md:text-5xl font-bold leading-snug mb-6">
+<span id="typed-text"></span>
+</h1>
+<p class="text-base md:text-lg text-gray-200 mb-10 leading-relaxed opacity-0 translate-y-4 transition-all duration-700" id="hero-paragraph">
+          At Assistary, we specialize in providing top-notch managed virtual assistant services 
+          and precise data annotation tailored for AI companies. Let us handle the details so you 
+          can focus on what matters most—growing your business.
+        </p>
+<div class="flex flex-wrap gap-4 opacity-0 translate-y-4 transition-all duration-700" id="hero-buttons">
+<!-- Calendly Popup Button -->
+<button class="px-6 py-3 rounded-lg bg-white text-black font-semibold hover:bg-gray-200 transition" data-calendly="">
+              Get Started
+            </button>
+<!-- Smooth scroll Button -->
+<a class="px-6 py-3 rounded-lg border border-white text-white font-semibold hover:bg-white hover:text-black transition inline-block text-center" href="#about">
+              Learn More
+            </a>
+</div>
+<!-- Toast container -->
+<div class="fixed top-5 right-5 space-y-2 z-50" id="toast-container"></div>
+</div>
+<!-- Right Column (empty for alignment) -->
+<div></div>
+</div>
+</div>
+</section>
+  <!-- About Us Section --------------------------------------------------------------------------------------------------------->
+  <section class="bg-white py-16" id="about">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24">
+    <!-- Top Row -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-24">
+     <!-- Left Title -->
+     <div class="text-left">
+      <h2 class="text-3xl md:text-4xl font-bold leading-snug text-gray-900">
+       Welcome to Assistary: Your Partner in Virtual Assistance and Data Annotation
+      </h2>
+     </div>
+     <!-- Right Description -->
+     <div>
+      <p class="text-gray-700 text-base md:text-lg leading-relaxed">
+       At Assistary, we specialize in providing top-notch managed virtual assistant services tailored 
+          to your business needs. Our expert team also offers precise data annotation, ensuring your AI 
+          projects are fueled with high-quality, labeled data. Discover how we can elevate your efficiency 
+          and accuracy today!
+      </p>
+     </div>
+    </div>
+    <!-- Middle Row -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+     <!-- Left Heading -->
+     <div class="text-left">
+      <p class="text-sm uppercase font-semibold text-blue-700 mb-2">
+       Empower
+      </p>
+      <h3 class="text-3xl md:text-4xl font-bold leading-snug text-gray-900">
+       Comprehensive Virtual Assistance and Data Solutions
+      </h3>
+     </div>
+     <!-- Right Description -->
+     <div>
+      <p class="text-gray-700 text-base md:text-lg leading-relaxed">
+       At Assistary, we specialize in providing top-notch managed virtual assistant services 
+          tailored to meet your unique business needs. Our expert team is dedicated to enhancing 
+          your productivity by handling administrative tasks efficiently. Additionally, we offer 
+          precise data annotation services that empower AI companies to achieve their goals.
+      </p>
+     </div>
+    </div>
+    <!-- Features (no cards, simple stacked) -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+     <div>
+      <i class="fas fa-user-check text-blue-600 text-2xl mb-3 block">
+      </i>
+      <h3 class="font-semibold text-lg text-gray-900">
+       Tailored Virtual Assistant Services
+      </h3>
+      <p class="text-gray-600 text-sm mt-2">
+       Our virtual assistants are trained to adapt to your specific requirements.
+      </p>
+     </div>
+     <div>
+      <i class="fas fa-edit text-blue-600 text-2xl mb-3 block">
+      </i>
+      <h3 class="font-semibold text-lg text-gray-900">
+       Expert Data Annotation
+      </h3>
+      <p class="text-gray-600 text-sm mt-2">
+       We provide accurate and efficient data annotation services.
+      </p>
+     </div>
+     <div>
+      <i class="fas fa-cogs text-blue-600 text-2xl mb-3 block">
+      </i>
+      <h3 class="font-semibold text-lg text-gray-900">
+       Streamlined Operations
+      </h3>
+      <p class="text-gray-600 text-sm mt-2">
+       Let us handle the details while you focus on growth.
+      </p>
+     </div>
+    </div>
+    <!-- Buttons -->
+    <div class="flex gap-4">
+     <a aria-label="Learn More" href="#learn2">
+      <button class="px-6 py-2 bg-[#1E88E5] text-white rounded-lg font-semibold hover:bg-blue-900 transition">
+       Learn More
+      </button>
+     </a>
+     <button class="px-6 py-2 border border-[#1E88E5] text-[#1E88E5] rounded-lg font-semibold hover:bg-blue-50 transition flex items-center gap-2" data-calendly="">
+      Get Started
+      <span>
+       →
+      </span>
+     </button>
+    </div>
+   </div>
+  </section>
+  <!-- Discover our exceptional service (parallax) Section ---------------------------------------------------------------------------->
+  <section class="relative bg-fixed bg-center bg-cover h-[300px]" id="services" style="background-image: url('assets/hero_img.png');">
+   <!-- Overlay -->
+   <div class="absolute inset-0 bg-black bg-opacity-50">
+   </div>
+   <!-- Container -->
+   <div class="relative z-10 flex items-center h-full">
+    <div class="max-w-7xl mx-auto px-8 lg:px-24 w-full">
+     <!-- Content -->
+     <div class="text-left max-w-2xl transition-all duration-700 ease-out opacity-0 translate-y-5 parallax-content">
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4 leading-snug">
+       Discover Our Exceptional Services
+      </h1>
+      <p class="text-white text-base md:text-lg mb-8 leading-relaxed">
+       Explore how our virtual assistants and data annotation can elevate your business to new heights.
+      </p>
+      <div class="flex flex-wrap gap-4">
+       <a aria-label="Learn More" class="bg-white text-gray-800 px-6 py-2 rounded-lg font-semibold hover:bg-gray-200 transition" href="#learn2">
+        Learn More
+       </a>
+       <a aria-label="Contact Us" class="bg-gray-700 text-white px-6 py-2 rounded-lg font-semibold hover:bg-gray-600 transition" href="#contact">
+        Contact Us
+       </a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Empower your business Section ----------------------------------------------------------------------------------------------->
+  <section class="bg-white py-16 relative">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative">
+    <!-- Left Content -->
+    <div class="text-left relative z-10" data-aos="fade-up">
+     <h2 class="text-3xl font-bold text-gray-900 mb-4 leading-snug">
+      Empower Your Business with
+      <br class="hidden md:block"/>
+      Our Expert Virtual Assistant Services
+     </h2>
+     <p class="text-gray-600 mb-8 leading-relaxed">
+      At Assistary, we provide tailored virtual assistant services designed to streamline your operations 
+        and enhance productivity. Our skilled assistants handle administrative tasks, allowing you to focus 
+        on what truly matters—growing your business.
+     </p>
+     <!-- Feature List -->
+     <div class="space-y-6">
+      <div class="flex items-start text-gray-800">
+       <i class="fas fa-hands-helping text-blue-600 text-2xl mr-3">
+       </i>
+       <p class="text-sm leading-relaxed">
+        Flexible support that adapts to your business needs.
+       </p>
+      </div>
+      <div class="flex items-start text-gray-800">
+       <i class="fas fa-user-tie text-blue-600 text-2xl mr-3">
+       </i>
+       <p class="text-sm leading-relaxed">
+        Professional assistants dedicated to your success.
+       </p>
+      </div>
+      <div class="flex items-start text-gray-800">
+       <i class="fas fa-tasks text-blue-600 text-2xl mr-3">
+       </i>
+       <p class="text-sm leading-relaxed">
+        Experience efficiency with our expert virtual assistants.
+       </p>
+      </div>
+     </div>
+    </div>
+    <!-- Right Image -->
+    <div class="flex justify-center relative" data-aos="fade-left" data-aos-delay="300">
+     <img alt="Virtual Assistant" class="rounded-2xl shadow-lg h-[450px] w-[450px] object-cover z-0" loading="lazy" src="assets/Empower_img.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Experience seamless support Section ------------------------------------------------->
+  <!-- 24/7 Virtual Assistant Services Section -->
+  <section class="bg-gray-100 py-16 relative">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative">
+    <!-- Left Content -->
+    <div class="text-left relative z-10" data-aos="fade-up">
+     <h2 class="text-3xl font-bold text-gray-900 mb-4">
+      Experience Seamless Support
+      <br/>
+      with Our
+      <span class="text-[#1E2BBF]">
+       24/7 Virtual Assistant Services
+      </span>
+     </h2>
+     <p class="text-gray-600 mb-8">
+      Our virtual assistants are available around the clock to cater to your needs. 
+        Whether it's administrative tasks or customer support, we ensure you never miss a beat.
+     </p>
+     <div class="grid grid-cols-2 gap-6">
+      <div class="text-left" data-aos="fade-up" data-aos-delay="100">
+       <div class="text-[#] text-4xl mb-3">
+        <i class="fas fa-clock text-blue-600">
+        </i>
+       </div>
+       <h3 class="font-semibold text-lg text-gray-800">
+        Always Available
+       </h3>
+       <p class="text-gray-600 text-sm">
+        Count on us for reliable support whenever you need it, day or night.
+       </p>
+      </div>
+      <div class="text-left" data-aos="fade-up" data-aos-delay="200">
+       <div class="text-blue-600 text-4xl mb-3">
+        <i class="fas fa-screwdriver-wrench">
+        </i>
+       </div>
+       <h3 class="font-semibold text-lg text-gray-800">
+        Tailored Solutions
+       </h3>
+       <p class="text-gray-600 text-sm">
+        Our services are customized to fit your unique business requirements and goals.
+       </p>
+      </div>
+     </div>
+    </div>
+    <!-- Right Image -->
+    <div class="flex justify-center relative" data-aos="fade-left" data-aos-delay="300">
+     <img alt="Virtual Assistant" class="rounded-2xl shadow-lg h-[450px] w-[450px] object-cover z-0" loading="lazy" src="assets/Experience_img.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Client Feedback Section -------------------------------------------------------->
+  <section class="bg-gray-100 py-16 relative">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24">
+    <!-- Header -->
+    <div class="text-left mb-12">
+     <p class="text-sm font-semibold text-gray-500 mb-2">
+      Testimonials
+     </p>
+     <h2 class="text-3xl font-bold text-gray-900 mb-2">
+      Client Feedback
+     </h2>
+     <p class="text-gray-600">
+      Assistary transformed our business operations effectively.
+     </p>
+    </div>
+    <!-- Testimonials -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+     <!-- Testimonial 1 -->
+     <div class="bg-white rounded-lg shadow p-6 relative">
+      <div class="flex items-center mb-3">
+       <div class="text-yellow-400 text-sm">
+        ★★★★★
+       </div>
+      </div>
+      <p class="text-gray-700 italic text-sm mb-6">
+       "The virtual assistant services were a game changer for us!"
+      </p>
+      <div class="flex items-center gap-4">
+       <img alt="Tedy Novel" class="w-10 h-10 rounded-full object-cover" loading="lazy" src="assets/Tedy N.jpg"/>
+       <div>
+        <p class="font-semibold text-gray-900 text-sm">
+         Tedy Novel
+        </p>
+        <p class="text-gray-500 text-xs">
+         CEO, Tech Innovations
+        </p>
+       </div>
+       <img alt="Tech Innovations" class="h-20 ml-auto" loading="lazy" src="assets/TechInov.png"/>
+      </div>
+     </div>
+     <!-- Testimonial 2 -->
+     <div class="bg-white rounded-lg shadow p-6 relative">
+      <div class="flex items-center mb-3">
+       <div class="text-yellow-400 text-sm">
+        ★★★★★
+       </div>
+      </div>
+      <p class="text-gray-700 italic text-sm mb-6">
+       "Their attention to detail is unmatched in the industry."
+      </p>
+      <div class="flex items-center gap-4">
+       <img alt="Lona Smith" class="w-10 h-10 rounded-full object-cover" loading="lazy" src="assets/Lona smith.jpg"/>
+       <div>
+        <p class="font-semibold text-gray-900 text-sm">
+         Lona Smith
+        </p>
+        <p class="text-gray-500 text-xs">
+         Manager, Creative Solutions
+        </p>
+       </div>
+       <img alt="Creative Solutions" class="h-20 ml-auto" loading="lazy" src="assets/Creativesol.png"/>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Getting started Section ----------------------------------------------------------->
+  <section class="bg-white py-16 relative">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 text-center">
+    <!-- Header -->
+    <div class="mb-12">
+     <p class="text-sm uppercase font-semibold text-blue-700 mb-2">
+      Simplify
+     </p>
+     <h2 class="text-3xl font-bold text-gray-900 mb-4">
+      Getting Started with Assistary's Services
+     </h2>
+     <p class="text-gray-600 max-w-2xl mx-auto">
+      Starting your journey with Assistary is easy. Follow our simple steps to access expert
+        virtual assistant services tailored to your needs.
+     </p>
+    </div>
+    <!-- Steps Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+     <!-- Step 1 -->
+     <div class="flex flex-col items-center text-center">
+      <i class="fas fa-clipboard-check text-4xl text-gray-800 mb-4">
+      </i>
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Step 1: Define Your Needs
+      </h3>
+      <p class="text-gray-600 text-sm">
+       Identify the tasks you want assistance with.
+      </p>
+     </div>
+     <!-- Step 2 -->
+     <div class="flex flex-col items-center text-center">
+      <i class="fas fa-handshake text-4xl text-gray-800 mb-4">
+      </i>
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Step 2: Connect with Us
+      </h3>
+      <p class="text-gray-600 text-sm">
+       Reach out through our contact form or call.
+      </p>
+     </div>
+     <!-- Step 3 -->
+     <div class="flex flex-col items-center text-center">
+      <i class="fas fa-cogs text-4xl text-gray-800 mb-4">
+      </i>
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Step 3: Customize Your Service
+      </h3>
+      <p class="text-gray-600 text-sm">
+       Work with our team to tailor your assistance.
+      </p>
+     </div>
+    </div>
+    <!-- Buttons -->
+    <div class="flex justify-center gap-4">
+     <a aria-label="Learn More" class="bg-gray-900 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition" href="#learn2">
+      Learn More
+     </a>
+     <!-- Sign Up button (can place anywhere, reusable) -->
+     <a class="bg-white border border-gray-900 text-gray-900 px-6 py-2 rounded-lg hover:bg-gray-100 transition cursor-pointer" data-signup="">
+      Sign Up
+      <span class="ml-1">
+       ›
+      </span>
+     </a>
+     <!-- Modal -->
+     <div class="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 hidden z-50" id="signup-modal">
+      <div class="bg-white rounded-lg shadow-lg p-6 w-full max-w-md relative">
+       <!-- Close -->
+       <button class="absolute top-3 right-3 text-gray-600 hover:text-black" id="close-modal">
+        ×
+       </button>
+       <h2 class="text-2xl font-bold mb-4">
+        Sign Up
+       </h2>
+       <form action="https://us9.list-manage.com/subscribe/post-json?u=2817204dc95294263bad59469&amp;id=be8a56ba5e&amp;c=?" class="space-y-4" id="mc-form" method="GET" novalidate="">
+        <input class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" name="FNAME" placeholder="Your Name" required="" type="text"/>
+        <input class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" name="EMAIL" placeholder="Your Email" required="" type="email"/>
+        <input class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" name="PHONE" placeholder="Phone Number (optional)" type="tel"/>
+        <button class="w-full bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition" type="submit">
+         Sign Up
+        </button>
+       </form>
+       <!-- Response message -->
+       <p class="text-sm mt-3 opacity-0 transition-opacity duration-300" id="mc-response">
+       </p>
+      </div>
+     </div>
+     <!-- Toast container -->
+     <div class="fixed bottom-4 right-4 space-y-2 z-50" id="toast-container">
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Connect with Assistary today Section ----------------------------------------------->
+  <section class="bg-blue-50 py-16">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Left Side: Title -->
+    <div class="text-left">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 font-montserrat mb-4">
+      Connect with Assistary Today
+     </h2>
+    </div>
+    <!-- Right Side: Description + Buttons -->
+    <div class="text-left">
+     <p class="text-gray-700 text-lg font-sans mb-6">
+      Ready to elevate your productivity? Contact us now to discover how our virtual assistant services can transform your business.
+     </p>
+     <div class="flex flex-wrap gap-4">
+      <a aria-label="Learn More" class="bg-white text-gray-800 px-6 py-2 rounded-md font-semibold shadow hover:bg-gray-200 transition" href="#learn2">
+       Learn More
+      </a>
+      <button class="bg-gray-800 text-white px-6 py-2 rounded-md font-semibold shadow hover:bg-gray-700 transition" data-calendly="">
+       Book Call
+      </button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Transform data in to insight Section -------------------------------------------------->
+  <section class="bg-white py-16">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Left Content -->
+    <div class="text-left">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-snug">
+      Transforming Data into Insights
+     </h2>
+     <h3 class="text-xl font-semibold text-gray-800 mb-6 leading-snug">
+      Expert Annotation Services for AI Innovations
+     </h3>
+     <p class="text-gray-700 text-base md:text-lg leading-relaxed">
+      At Assistary, we specialize in precise data annotation services designed specifically for AI companies. 
+        Our team ensures high-quality, reliable annotations that empower your AI models to learn and perform better.
+     </p>
+    </div>
+    <!-- Right Image -->
+    <div class="flex justify-center pl-6 md:pl-12 relative">
+     <img alt="Team collaborating on data annotation" class="rounded-2xl shadow-lg h-[450px] w-[450px] object-cover -ml-24 md:-ml-32 z-0" loading="lazy" src="assets/Transforming_img.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Comprehensive Data Annotation Section ------------------------------------------------->
+  <section class="bg-blue-50 py-16">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Left Content -->
+    <div class="text-left">
+     <p class="text-sm font-semibold text-blue-700 uppercase mb-2">
+      Precision
+     </p>
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-snug">
+      Comprehensive Data Annotation
+      <br class="hidden md:block"/>
+      Services Tailored for You
+     </h2>
+     <p class="text-gray-700 text-base md:text-lg mb-8 leading-relaxed">
+      At Assistary, we specialize in various types of data annotation to meet your needs. 
+        From images to text and video, our services ensure your data is accurately prepared for AI applications.
+     </p>
+     <!-- Features -->
+     <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-10">
+      <div>
+       <i class="fas fa-image text-blue-600 text-2xl mb-3 block">
+       </i>
+       <h3 class="font-semibold text-base text-gray-900">
+        Image Annotation
+       </h3>
+       <p class="text-gray-600 text-sm mt-2">
+        Transforming visuals into actionable data with precision and detail.
+       </p>
+      </div>
+      <div>
+       <i class="fas fa-file-alt text-blue-600 text-2xl mb-3 block">
+       </i>
+       <h3 class="font-semibold text-base text-gray-900">
+        Text Annotation
+       </h3>
+       <p class="text-gray-600 text-sm mt-2">
+        Enhancing textual data for better understanding and machine learning applications.
+       </p>
+      </div>
+      <div>
+       <i class="fas fa-video text-blue-600 text-2xl mb-3 block">
+       </i>
+       <h3 class="font-semibold text-base text-gray-900">
+        Video Annotation
+       </h3>
+       <p class="text-gray-600 text-sm mt-2">
+        Labeling objects, actions, and events in video to support advanced AI models.
+       </p>
+      </div>
+     </div>
+     <!-- Buttons -->
+     <div class="flex space-x-4">
+      <a aria-label="Learn More" class="bg-white border border-gray-300 text-gray-700 px-6 py-2 rounded-lg shadow hover:bg-gray-100 transition" href="#learn3">
+       Learn More
+      </a>
+      <a aria-label="Get Started →" class="bg-blue-600 text-white px-6 py-2 rounded-lg shadow hover:bg-blue-700 transition" data-signup="" href="javascript:void(0)">
+       Get Started →
+      </a>
+     </div>
+    </div>
+    <!-- Right Image -->
+    <div class="flex justify-center pl-6 md:pl-12 relative">
+     <img alt="Data Annotation Service" class="rounded-2xl shadow-lg h-[450px] w-[450px] object-cover -ml-24 md:-ml-32 z-0" loading="lazy" src="assets/comprehensive_img.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Experience unparalled support ------------------------------------------------------------------------------------------->
+  <section class="bg-white py-16" id="learn2">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 text-center">
+    <!-- Heading -->
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+     Experience unparalleled support with our dedicated
+     <br class="hidden md:block"/>
+     Data Annotation and virtual assistant services.
+    </h2>
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+     <!-- Card 1 -->
+     <div class="flex flex-col items-center text-center max-w-xs mx-auto h-full">
+      <img alt="Annotation Services" class="rounded-lg shadow-md mb-4 h-36 w-full object-cover" loading="lazy" src="assets/Transform_your_data0.png"/>
+      <h3 class="text-base font-semibold text-gray-900 mb-2">
+       Transform your data processes with our expert annotation services.
+      </h3>
+      <p class="text-gray-600 text-sm mb-3">
+       Our virtual assistants are trained to streamline your tasks efficiently.
+      </p>
+      <button <a="" class="text-blue-600 font-medium hover:underline text-sm mt-auto" data-calendly="" href="#learn-more">
+       Get Started →
+      </button>
+     </div>
+     <!-- Card 2 -->
+     <div class="flex flex-col items-center text-center max-w-xs mx-auto h-full">
+      <img alt="Boost Productivity" class="rounded-lg shadow-md mb-4 h-36 w-full object-cover" loading="lazy" src="assets/Boost_productivity1.png"/>
+      <h3 class="text-base font-semibold text-gray-900 mb-2">
+       Boost productivity with our tailored solutions for your business needs.
+      </h3>
+      <p class="text-gray-600 text-sm mb-3">
+       We provide customized support that adapts to your unique requirements.
+      </p>
+      <button <a="" class="text-blue-600 font-medium hover:underline text-sm mt-auto" data-calendly="" href="#learn-more">
+       Get Started →
+      </button>
+     </div>
+     <!-- Card 3 -->
+     <div class="flex flex-col items-center text-center max-w-xs mx-auto h-full">
+      <img alt="Reliable Services" class="rounded-lg shadow-md mb-4 h-36 w-full object-cover" loading="lazy" src="assets/Partner_wuth_us0.png"/>
+      <h3 class="text-base font-semibold text-gray-900 mb-2">
+       Partner with us for reliable and efficient data annotation services.
+      </h3>
+      <p class="text-gray-600 text-sm mb-3">
+       Our team ensures accuracy and quality in every data project.
+      </p>
+      <button <a="" class="text-blue-600 font-medium hover:underline text-sm mt-auto" data-calendly="" href="#learn-more">
+       Get Started →
+      </button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Unlock the Power of Data Annotation Section -------------------------------------------------------->
+  <section class="bg-gray-100 py-16" id="learn3">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Left Content -->
+    <div class="text-left">
+     <p class="text-sm font-semibold text-blue-700 uppercase mb-2">
+      Precision
+     </p>
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6 leading-snug">
+      Unlock the Power of Data
+      <br class="hidden md:block"/>
+      Annotation
+     </h2>
+     <p class="text-gray-700 text-base md:text-lg mb-8 leading-relaxed">
+      Enhance your AI models with our expert data annotation services. 
+        Experience improved accuracy and efficiency in your machine learning projects.
+     </p>
+     <!-- Features -->
+     <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-8">
+      <div>
+       <h3 class="font-semibold text-lg text-gray-900 mb-2">
+        Boost Performance
+       </h3>
+       <p class="text-gray-600 text-sm">
+        Achieve higher model accuracy with meticulously annotated datasets.
+       </p>
+      </div>
+      <div>
+       <h3 class="font-semibold text-lg text-gray-900 mb-2">
+        Save Time
+       </h3>
+       <p class="text-gray-600 text-sm">
+        Focus on your core business while we handle your data needs.
+       </p>
+      </div>
+     </div>
+     <!-- Buttons -->
+     <div class="flex space-x-4">
+      <a aria-label="Learn More" class="bg-white border border-gray-300 text-gray-700 px-6 py-2 rounded-lg shadow hover:bg-gray-100 transition" href="#contact">
+       Learn More
+      </a>
+      <a aria-label="Get Started →" class="bg-gray-900 text-white px-6 py-2 rounded-lg shadow hover:bg-gray-800 transition" data-signup="" href="javascript:void(0)">
+       Get Started →
+      </a>
+     </div>
+    </div>
+    <!-- Right Image -->
+    <div class="flex justify-center relative">
+     <img alt="Data Annotation Service" class="rounded-2xl shadow-lg h-[450px] w-[450px] object-cover" loading="lazy" src="assets/Unlock_the_power_img.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Testimony of Data Annotation Section -------------------------------------------------------->
+  <section class="bg-gray-100 py-20">
+   <div class="max-w-3xl mx-auto px-6 text-center">
+    <!-- Stars -->
+    <div class="flex justify-center mb-6">
+     <span class="text-yellow-500 text-lg">
+      ★
+     </span>
+     <span class="text-yellow-500 text-lg">
+      ★
+     </span>
+     <span class="text-yellow-500 text-lg">
+      ★
+     </span>
+     <span class="text-yellow-500 text-lg">
+      ★
+     </span>
+     <span class="text-yellow-500 text-lg">
+      ★
+     </span>
+    </div>
+    <!-- Quote -->
+    <p class="text-base md:text-lg text-gray-700 mb-8 leading-relaxed max-w-2xl mx-auto">
+     "Assistary’s data annotation services have transformed our AI models, 
+      providing accuracy and efficiency that we never thought possible."
+    </p>
+    <!-- Author Info -->
+    <div class="flex items-center justify-center space-x-4">
+     <!-- Avatar -->
+     <img alt="John Hickory" class="w-12 h-12 rounded-full object-cover" loading="lazy" src="assets/John H.jpg"/>
+     <!-- Name & Title -->
+     <div class="text-left">
+      <p class="font-semibold text-gray-900">
+       John Hickory
+      </p>
+      <p class="text-sm text-gray-600">
+       Data Scientist, TechCorp
+      </p>
+     </div>
+     <!-- Divider -->
+     <div class="h-6 border-l border-gray-300">
+     </div>
+     <!-- Company Logo -->
+     <img alt="TechCorp" class="h-20" loading="lazy" src="assets/TechCorp.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Get your custom quote today Section ----------------------------------------------->
+  <section class="bg-white py-16">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Left Side: Title -->
+    <div class="text-left">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 font-montserrat mb-4">
+      Get Your Custom Quote Today
+     </h2>
+    </div>
+    <!-- Right Side: Description + Buttons -->
+    <div class="text-left">
+     <p class="text-gray-700 text-lg font-sans mb-6">
+      Ready to elevate your projects with expert data annotation or virtual assistance? Contact us now for a tailored consultation that meets your uneque needs.
+     </p>
+     <div class="flex flex-wrap gap-4">
+      <a aria-label="Learn More" class="bg-white text-gray-800 px-6 py-2 rounded-md font-semibold shadow hover:bg-gray-200 transition" href="contacts">
+       Learn More
+      </a>
+      <button <a="" class="bg-gray-800 text-white px-6 py-2 rounded-md font-semibold shadow hover:bg-gray-700 transition" data-calendly="" href="#book-call">
+       Book Call
+      </button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Unlock your potential Section ----------------------------------------------->
+  <section class="bg-blue-50 py-16 relative">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative">
+    <!-- Left Content -->
+    <div class="text-left relative z-10" data-aos="fade-up">
+     <h2 class="text-3xl font-bold text-gray-900 mb-4 leading-snug">
+      Unlock Your Potential with Our
+      <br/>
+      Expert Virtual Assistant and Annotation Services
+     </h2>
+     <p class="text-gray-600 mb-8">
+      Choosing Assistary means gaining access to skilled professionals who streamline your tasks 
+        and enhance productivity. Our tailored solutions in virtual assistance and data annotation 
+        empower your business to thrive.
+     </p>
+     <!-- Features -->
+     <div class="grid grid-cols-2 gap-6">
+      <div class="text-left" data-aos="fade-up" data-aos-delay="100">
+       <h3 class="font-semibold text-lg text-gray-800 mb-2">
+        Expert Support
+       </h3>
+       <p class="text-gray-600 text-sm">
+        Our team provides dedicated support to handle your administrative tasks efficiently.
+       </p>
+      </div>
+      <div class="text-left" data-aos="fade-up" data-aos-delay="200">
+       <h3 class="font-semibold text-lg text-gray-800 mb-2">
+        Quality Assurance
+       </h3>
+       <p class="text-gray-600 text-sm">
+        We ensure high-quality data annotation that meets your specific requirements and standards.
+       </p>
+      </div>
+     </div>
+    </div>
+    <!-- Right Image -->
+    <div class="flex justify-center relative" data-aos="fade-left" data-aos-delay="300">
+     <img alt="Virtual Assistant" class="rounded-2xl shadow-lg h-[450px] w-[450px] object-cover z-0" loading="lazy" src="assets/Partner_with_us_img.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- Trusted by the world's top organizations Section ---------------------------------------------------------------->
+  <section class="bg-white py-16">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-lg font-semibold text-gray-900 mb-8">
+     Our team brings deep expertise in AI and cutting-edge technologies, applying the latest tools to help our clients achieve smarter, faster, and more efficient outcomes.
+    </h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-8 items-center justify-center">
+     <img alt="Asana" class="h-16 mx-auto" loading="lazy" src="assets/logos/Asana_logo.png"/>
+     <img alt="QuickBooks" class="h-16 mx-auto" loading="lazy" src="assets/logos/Quickbooks-Logo.png"/>
+     <img alt="Bill.com" class="h-16 mx-auto" loading="lazy" src="assets/logos/bill.png"/>
+     <img alt="Zoho" class="h-16 mx-auto" loading="lazy" src="assets/logos/ZOHO_logo.png"/>
+     <img alt="Monday.com" class="h-16 mx-auto" loading="lazy" src="assets/logos/monday.png"/>
+     <img alt="Zoom" class="h-16 mx-auto" loading="lazy" src="assets/logos/zoom-logo.webp"/>
+     <img alt="Constant Contact" class="h-16 mx-auto" loading="lazy" src="assets/logos/constant-contact-logo.webp"/>
+     <img alt="Labelbox" class="h-16 mx-auto" loading="lazy" src="assets/logos/Labelbox_Logo.jpg"/>
+     <img alt="SuperAnnotate" class="h-16 mx-auto" loading="lazy" src="assets/logos/SA.webp"/>
+     <img alt="CVAT" class="h-16 mx-auto" loading="lazy" src="assets/logos/cvat.png"/>
+     <img alt="Dataloop" class="h-16 mx-auto" loading="lazy" src="assets/logos/Dataloop.png"/>
+     <img alt="Prodigy" class="h-16 mx-auto" loading="lazy" src="assets/logos/prodigy.png"/>
+    </div>
+   </div>
+  </section>
+  <!-- FAQ's Section ---------------------------------------------------------------->
+  <section class="bg-blue-50 py-20" id="faq">
+   <div class="max-w-4xl mx-auto px-6 lg:px-12 text-center" x-data="{ open: null }">
+    <!-- Heading -->
+    <h2 class="text-3xl font-bold text-gray-900 mb-4">
+     FAQs
+    </h2>
+    <p class="text-gray-600 mb-12">
+     Here are some common questions about our discovery call process.
+    </p>
+    <!-- FAQ Accordion -->
+    <div class="space-y-4 text-left">
+     <!-- Item 1 -->
+     <div class="bg-white rounded-lg shadow p-6">
+      <button @click="open === 1 ? open = null : open = 1" class="w-full flex justify-between items-center text-left font-semibold text-gray-900">
+       What is a discovery call?
+       <span class="text-xl text-gray-500" x-text="open === 1 ? '−' : '+'">
+       </span>
+      </button>
+      <p class="text-gray-600 mt-2 text-sm" x-show="open === 1" x-transition="">
+       A discovery call is an initial conversation to understand your needs. We’ll discuss your
+          goals and how our services can help you achieve them. This call is a great opportunity to
+          ask questions and clarify any doubts.
+      </p>
+     </div>
+     <!-- Item 2 -->
+     <div class="bg-white rounded-lg shadow p-6">
+      <button @click="open === 2 ? open = null : open = 2" class="w-full flex justify-between items-center text-left font-semibold text-gray-900">
+       How long is it?
+       <span class="text-xl text-gray-500" x-text="open === 2 ? '−' : '+'">
+       </span>
+      </button>
+      <p class="text-gray-600 mt-2 text-sm" x-show="open === 2" x-transition="">
+       The discovery call typically lasts about 30 minutes. This allows us to cover all necessary
+          topics without rushing. We want to ensure you have ample time to share your needs.
+      </p>
+     </div>
+     <!-- Item 3 -->
+     <div class="bg-white rounded-lg shadow p-6">
+      <button @click="open === 3 ? open = null : open = 3" class="w-full flex justify-between items-center text-left font-semibold text-gray-900">
+       Is it free?
+       <span class="text-xl text-gray-500" x-text="open === 3 ? '−' : '+'">
+       </span>
+      </button>
+      <p class="text-gray-600 mt-2 text-sm" x-show="open === 3" x-transition="">
+       Yes, the discovery call is completely free of charge. We believe in providing value upfront.
+          This helps us build a relationship based on trust and understanding.
+      </p>
+     </div>
+     <!-- Item 4 -->
+     <div class="bg-white rounded-lg shadow p-6">
+      <button @click="open === 4 ? open = null : open = 4" class="w-full flex justify-between items-center text-left font-semibold text-gray-900">
+       What should I prepare?
+       <span class="text-xl text-gray-500" x-text="open === 4 ? '−' : '+'">
+       </span>
+      </button>
+      <p class="text-gray-600 mt-2 text-sm" x-show="open === 4" x-transition="">
+       It’s helpful to have an idea of your goals and any specific challenges you’re facing. You
+          may also want to prepare questions about our services. This will make our conversation more productive.
+      </p>
+     </div>
+     <!-- Item 5 -->
+     <div class="bg-white rounded-lg shadow p-6">
+      <button @click="open === 5 ? open = null : open = 5" class="w-full flex justify-between items-center text-left font-semibold text-gray-900">
+       How do I book?
+       <span class="text-xl text-gray-500" x-text="open === 5 ? '−' : '+'">
+       </span>
+      </button>
+      <p class="text-gray-600 mt-2 text-sm" x-show="open === 5" x-transition="">
+       Booking a discovery call is easy! Simply visit our booking page and choose a time that
+          works for you. You’ll receive a confirmation email with all the details.
+      </p>
+     </div>
+    </div>
+    <!-- Bottom CTA -->
+    <div class="mt-16">
+     <h3 class="text-xl font-semibold text-gray-900 mb-2">
+      Still have questions?
+     </h3>
+     <p class="text-gray-600 mb-6">
+      We’re here to help!
+     </p>
+     <a aria-label="Contact" class="px-6 py-2 bg-white border border-gray-300 rounded-lg shadow text-gray-700 hover:bg-gray-100 transition" href="#contact">
+      Contact
+     </a>
+    </div>
+   </div>
+  </section>
+  <!-- Pricing Plan Section ---------------------------------------------------------------->
+  <section class="bg-white py-20" id="quote">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <!-- Left Content -->
+    <div class="space-y-8">
+     <div>
+      <p class="text-sm font-semibold text-blue-700 uppercase">
+       Affordable
+      </p>
+      <h2 class="text-4xl font-bold text-gray-900 mt-2">
+       Pricing Plans
+      </h2>
+      <p class="text-gray-600 mt-4 max-w-md">
+       Choose the perfect plan that suits your needs for virtual assistance and data annotation.
+      </p>
+     </div>
+     <!-- Features -->
+     <div class="space-y-6">
+      <div class="flex items-start space-x-4">
+       <span class="text-2xl">
+        <i class="fas fa-random text-blue-600 text-2xl">
+        </i>
+       </span>
+       <div>
+        <h3 class="font-semibold text-gray-900">
+         Flexible Options
+        </h3>
+        <p class="text-gray-600 text-sm">
+         Select from various tiers tailored to your specific requirements and budget.
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4">
+       <span class="text-2xl">
+        <i class="fas fa-headset text-blue-600 text-2xl">
+        </i>
+       </span>
+       <div>
+        <h3 class="font-semibold text-gray-900">
+         Expert Support
+        </h3>
+        <p class="text-gray-600 text-sm">
+         Receive dedicated assistance from skilled virtual assistants and data specialists.
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4">
+       <span class="text-2xl">
+        <i class="fas fa-balance-scale text-blue-600 text-2xl">
+        </i>
+       </span>
+       <div>
+        <h3 class="font-semibold text-gray-900">
+         Transparent Pricing
+        </h3>
+        <p class="text-gray-600 text-sm">
+         No hidden fees—know exactly what you’re paying for with our clear pricing structure.
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+    <!-- Pricing Card -->
+    <div class="bg-white rounded-xl shadow-md border p-8 w-full max-w-md mx-auto">
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h3 class="text-xl font-semibold text-gray-900">
+        Full Time Assistant
+       </h3>
+       <p class="text-gray-600 text-sm">
+        Ideal for startups/growing businesses
+       </p>
+      </div>
+      <div class="text-3xl font-bold text-gray-900">
+       $3000
+       <span class="text-base font-medium">
+        /mo
+       </span>
+      </div>
+     </div>
+     <hr class="mb-6"/>
+     <p class="text-sm font-semibold text-gray-800 mb-4">
+      Includes:
+     </p>
+     <div class="grid grid-cols-2 gap-3 text-sm text-gray-700 mb-8">
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        40+ hours of assistance
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Data entry support
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Email management services
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Calendar scheduling help
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Social media updates
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Basic research tasks
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Monthly performance report
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Dedicated account manager
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        24/7 customer support
+       </span>
+      </div>
+      <div class="flex items-center space-x-2">
+       <span>
+        ✔
+       </span>
+       <span>
+        Priority service access
+       </span>
+      </div>
+     </div>
+     <!-- Button -->
+     <a aria-label="Get Started" class="block w-full text-center bg-blue-600 text-white py-3 rounded-lg font-medium hover:bg-blue-700 transition" href="#contact">
+      Get Started
+     </a>
+    </div>
+   </div>
+  </section>
+  <!-- Schedule your discovery call section ------------------------------------------>
+  <section class="bg-gray-100 py-16">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Left Side: Title -->
+    <div class="text-left">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 font-montserrat mb-4">
+      Schedule Your Discovery Call
+     </h2>
+    </div>
+    <!-- Right Side: Description + Buttons -->
+    <div class="text-left">
+     <p class="text-gray-700 text-lg font-sans mb-6">
+      Ready to elevate your productivity? Connet with us today to explore how our virtual assistant services can transform your business.
+     </p>
+     <div class="flex flex-wrap gap-4">
+      <a aria-label="Learn More" class="bg-white text-gray-800 px-6 py-2 rounded-md font-semibold shadow hover:bg-gray-200 transition" href="#contact">
+       Learn More
+      </a>
+      <button <a="" class="bg-gray-800 text-white px-6 py-2 rounded-md font-semibold shadow hover:bg-gray-700 transition" data-calendly="" href="#book-call">
+       Book Call
+      </button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Get in Touch Section ---------------------------------------------------------------->
+  <section class="bg-white py-20">
+   <div class="max-w-7xl mx-auto px-8 lg:px-24">
+    <!-- Heading -->
+    <div class="text-center mb-16">
+     <h2 class="text-4xl font-bold text-gray-900">
+      Get in Touch
+     </h2>
+     <p class="text-gray-600 mt-4">
+      We’re here to assist you with any inquiries.
+     </p>
+    </div>
+    <!-- Contact Info -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+     <!-- Email -->
+     <div>
+      <div class="text-4xl text-blue-600 mb-4">
+       <i class="fas fa-envelope">
+       </i>
+      </div>
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Email
+      </h3>
+      <p class="text-gray-600 mb-2">
+       Reach out to us anytime for support and information.
+      </p>
+      <a aria-label="info@assistarygroup.com" class="text-blue-600 font-medium hover:text-accent hover:underline transition" href="mailto:info@assistarygroup.com">
+       info@assistarygroup.com
+      </a>
+     </div>
+     <!-- Phone -->
+     <div>
+      <div class="text-4xl text-blue-600 mb-4">
+       <i class="fas fa-phone-alt">
+       </i>
+      </div>
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Phone
+      </h3>
+      <p class="text-gray-600 mb-2">
+       Call us for immediate assistance or to schedule a consultation.
+      </p>
+      <a aria-label="(+254) 11-1691-147" class="text-blue-600 font-medium hover:text-accent hover:underline transition" href="tel:+254111691147">
+       (+254) 11-1691-147
+      </a>
+     </div>
+     <!-- Office -->
+     <div>
+      <div class="text-4xl text-blue-600 mb-4">
+       <i class="fas fa-map-marker-alt">
+       </i>
+      </div>
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Office
+      </h3>
+      <p class="text-gray-600 mb-2">
+       Visit us at our headquarters for in-person consultations.
+      </p>
+      <p class="text-gray-800 font-medium">
+       4th Floor, Delta Corner Annex Ring Road Westlands
+      </p>
+     </div>
+    </div>
+    <!-- Divider -->
+    <div class="border-t my-16">
+    </div>
+    <!-- Subscribe to updates Section ------------------------------>
+    <div class="text-center">
+     <h2 class="text-3xl font-bold text-gray-900 mb-4">
+      Subscribe to updates
+     </h2>
+     <p class="text-gray-600 mb-8">
+      Stay informed with our latest news and offers.
+     </p>
+     <form action="https://us9.list-manage.com/subscribe/post-json?u=2817204dc95294263bad59469&amp;id=be8a56ba5e&amp;c=?" class="flex flex-col sm:flex-row justify-center items-center max-w-md mx-auto space-y-4 sm:space-y-0 sm:space-x-4" id="mc-form" method="GET">
+      <input class="w-full sm:w-auto flex-1 px-4 py-3 rounded-md border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:outline-none" id="mce-EMAIL" name="EMAIL" placeholder="Your email here" required="" type="email"/>
+      <button class="px-6 py-3 bg-gray-800 text-white rounded-md hover:bg-gray-900 transition flex items-center justify-center space-x-2" id="mc-submit" type="submit">
+       <span id="mc-btn-text">
+        Subscribe
+       </span>
+       <svg class="animate-spin h-5 w-5 text-white hidden" fill="none" id="mc-spinner" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4">
+        </circle>
+        <path class="opacity-75" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" fill="currentColor">
+        </path>
+       </svg>
+      </button>
+     </form>
+     <!-- Feedback messages -->
+     <p class="text-sm mt-3 opacity-0 transition-opacity duration-300" id="mc-response">
+     </p>
+     <p class="text-xs text-gray-500 mt-3">
+      By subscribing, you accept our
+      <a class="underline hover:text-blue-700" data-modal="privacy-modal">
+       Privacy Policy
+      </a>
+      .
+     </p>
+    </div>
+   </div>
+  </section>
+  <!-- Contact Section ---------------------------------------------------------------------------------------------------------------->
+  <section class="contact bg-gray-100 py-16" data-aos="fade-up" id="contact">
+   <div class="max-w-3xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-gray-900 mb-6">
+     Contact Us
+    </h2>
+    <form class="space-y-4 bg-white p-8 rounded-2xl shadow-md" id="contact-form">
+     <input class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name="name" placeholder="Your Name" required="" type="text"/>
+     <input class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name="email" placeholder="Your Email" required="" type="email"/>
+     <textarea class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name="message" placeholder="Your Message" required="" rows="5"></textarea>
+     <button class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition" type="submit">
+      Send Message
+     </button>
+    </form>
+   </div>
+  </section>
+  <!-- Toast Container -->
+  <div class="fixed top-5 right-5 space-y-3 z-50" id="toast-container">
+  </div>
+  <!-- Privacy Policy Modal ------------------------------------------------------------------------------------------------------------------>
+  <div class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 opacity-0 transition-opacity duration-300" id="privacy-modal">
+   <div class="bg-white rounded-lg shadow-lg max-w-4xl w-full p-6 relative max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+    <!-- Close Button -->
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-black text-2xl" data-close="privacy-modal">
+     ×
+    </button>
+    <!-- Privacy Policy Content -->
+    <section class="text-gray-800 leading-relaxed">
+     <h1 class="text-3xl font-bold mb-6">
+      Privacy Policy
+     </h1>
+     <p class="mb-4">
+      Last Updated:
+      <strong>
+       9/22/2025
+      </strong>
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      1. Introduction
+     </h2>
+     <p>
+      Assistary ("we," "our," or "us") values your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our website or services.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      2. Information We Collect
+     </h2>
+     <ul class="list-disc list-inside space-y-1">
+      <li>
+       <strong>
+        Personal Information:
+       </strong>
+       Name, email, phone number, and details you provide when signing up or contacting us.
+      </li>
+      <li>
+       <strong>
+        Usage Data:
+       </strong>
+       IP address, browser type, device info, and interaction with our website.
+      </li>
+      <li>
+       <strong>
+        Cookies &amp; Tracking:
+       </strong>
+       We may use cookies to improve user experience and analyze traffic.
+      </li>
+     </ul>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      3. How We Use Your Information
+     </h2>
+     <ul class="list-disc list-inside space-y-1">
+      <li>
+       Provide and improve our services.
+      </li>
+      <li>
+       Respond to inquiries and requests.
+      </li>
+      <li>
+       Send updates or promotional materials (opt-out anytime).
+      </li>
+      <li>
+       Comply with legal obligations.
+      </li>
+     </ul>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      4. Sharing Your Information
+     </h2>
+     <p>
+      We do not sell or rent your data. We may share information with service providers (like Calendly or Mailchimp) or with legal authorities when required by law.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      5. Data Retention
+     </h2>
+     <p>
+      We keep your data only as long as necessary to provide services and comply with obligations.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      6. Your Rights
+     </h2>
+     <p>
+      You may have rights under GDPR/CCPA, including access, correction, deletion, or opting out of marketing.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      7. Security
+     </h2>
+     <p>
+      We take reasonable measures to protect your data, but no method is 100% secure.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      8. Third-Party Links
+     </h2>
+     <p>
+      We are not responsible for third-party sites linked on our website.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      9. Contact Us
+     </h2>
+     <p>
+      📧
+      <a aria-label="info@assistarygroup.com" class="text-blue-600 hover:underline" href="mailto:info@assistarygroup.com">
+       info@assistarygroup.com
+      </a>
+      <br/>
+      📞
+      <a aria-label="(+254) 11-1691-147" class="text-blue-600 hover:underline" href="tel:+254111691147">
+       (+254) 11-1691-147
+      </a>
+     </p>
+    </section>
+   </div>
+  </div>
+  <!-- Terms of Service Modal ---------------------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 opacity-0 transition-opacity duration-300" id="terms-modal">
+   <div class="bg-white rounded-lg shadow-lg max-w-4xl w-full p-6 relative max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+    <!-- Close Button -->
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-black text-2xl" data-close="terms-modal">
+     ×
+    </button>
+    <!-- Terms Content -->
+    <section class="text-gray-800 leading-relaxed">
+     <h1 class="text-3xl font-bold mb-6">
+      Terms of Service
+     </h1>
+     <p class="mb-4">
+      Last Updated:
+      <strong>
+       9/22/2025
+      </strong>
+     </p>
+     <!-- Your content continues... -->
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      1. Acceptance of Terms
+     </h2>
+     <p>
+      By using Assistary’s services, you agree to these Terms. If you do not agree, please discontinue use.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      2. Services
+     </h2>
+     <p>
+      Assistary provides virtual assistant, data annotation, and related services. We may update or discontinue services at any time.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      3. User Responsibilities
+     </h2>
+     <ul class="list-disc list-inside space-y-1">
+      <li>
+       Provide accurate and complete information when signing up.
+      </li>
+      <li>
+       Use services lawfully and responsibly.
+      </li>
+      <li>
+       Do not misuse or resell services without permission.
+      </li>
+     </ul>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      4. Payments &amp; Subscriptions
+     </h2>
+     <p>
+      You agree to pay all applicable fees. Prices may change with notice.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      5. Cancellations &amp; Refunds
+     </h2>
+     <p>
+      Refunds are handled case-by-case. Contact us at
+      <a aria-label="info@assistarygroup.com" class="text-blue-600 hover:underline" href="mailto:info@assistarygroup.com">
+       info@assistarygroup.com
+      </a>
+      .
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      6. Disclaimer of Warranties
+     </h2>
+     <p>
+      Services are provided “as is” without warranties of any kind.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      7. Limitation of Liability
+     </h2>
+     <p>
+      We are not liable for indirect or consequential damages. Our maximum liability is limited to the amount paid for services.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      8. Intellectual Property
+     </h2>
+     <p>
+      All content and materials remain Assistary’s property and may not be reused without consent.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      9. Termination
+     </h2>
+     <p>
+      We may suspend or terminate accounts if these Terms are violated.
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      10. Governing Law
+     </h2>
+     <p>
+      These Terms are governed by the laws of Kenya (or your local jurisdiction).
+     </p>
+     <h2 class="text-xl font-semibold mt-6 mb-2">
+      11. Contact Us
+     </h2>
+     <p>
+      📧
+      <a aria-label="info@assistarygroup.com" class="text-blue-600 hover:underline" href="mailto:info@assistarygroup.com">
+       info@assistarygroup.com
+      </a>
+      <br/>
+      📞
+      <a aria-label="(+254) 11-1691-147" class="text-blue-600 hover:underline" href="tel:+254111691147">
+       (+254) 11-1691-147
+      </a>
+     </p>
+    </section>
+   </div>
+  </div>
+  <!-- Mission Modal ------------------------------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 opacity-0 transition-opacity duration-300" id="mission-modal">
+   <div class="bg-white rounded-lg shadow-lg max-w-3xl w-full p-6 relative max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+    <!-- Close -->
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-black text-2xl" data-close="mission-modal">
+     ×
+    </button>
+    <!-- Content -->
+    <h1 class="text-3xl font-bold mb-4">
+     Our Mission
+    </h1>
+    <p class="text-gray-700 leading-relaxed">
+     To empower businesses and individuals with reliable virtual assistant and data support services, 
+      enabling them to focus on growth and innovation.
+    </p>
+   </div>
+  </div>
+  <!-- Vision Modal ---------------------------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 opacity-0 transition-opacity duration-300" id="vision-modal">
+   <div class="bg-white rounded-lg shadow-lg max-w-3xl w-full p-6 relative max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+    <!-- Close -->
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-black text-2xl" data-close="vision-modal">
+     ×
+    </button>
+    <!-- Content -->
+    <h1 class="text-3xl font-bold mb-4">
+     Our Vision
+    </h1>
+    <p class="text-gray-700 leading-relaxed">
+     To be a trusted global partner in delivering seamless virtual assistance and data solutions 
+      that drive efficiency, scalability, and success.
+    </p>
+   </div>
+  </div>
+  <!-- Values Modal ----------------------------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 opacity-0 transition-opacity duration-300" id="values-modal">
+   <div class="bg-white rounded-lg shadow-lg max-w-3xl w-full p-6 relative max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+    <!-- Close -->
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-black text-2xl" data-close="values-modal">
+     ×
+    </button>
+    <!-- Content -->
+    <h1 class="text-3xl font-bold mb-4">
+     Our Values
+    </h1>
+    <ul class="list-disc list-inside space-y-2 text-gray-700">
+     <li>
+      <strong>
+       Integrity
+      </strong>
+      – We operate with transparency and honesty in everything we do.
+     </li>
+     <li>
+      <strong>
+       Excellence
+      </strong>
+      – We strive to deliver the highest quality services.
+     </li>
+     <li>
+      <strong>
+       Innovation
+      </strong>
+      – We embrace technology to enhance our solutions.
+     </li>
+     <li>
+      <strong>
+       Collaboration
+      </strong>
+      – We work closely with clients to meet unique needs.
+     </li>
+     <li>
+      <strong>
+       Customer Focus
+      </strong>
+      – Your success is our top priority.
+     </li>
+    </ul>
+   </div>
+  </div>
+  <!-- Accessibility Modal ----------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-60 hidden flex items-center justify-center z-50" id="accessibilityModal">
+   <div class="bg-white rounded-lg shadow-xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative p-6">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-2xl" id="closeAccessibility">
+     ×
+    </button>
+    <h2 class="text-2xl font-bold mb-4">
+     Accessibility Statement
+    </h2>
+    <p class="mb-4">
+     Assistary is committed to making our website accessible and usable for everyone. We strive to follow the Web Content Accessibility Guidelines (WCAG) and improve accessibility continuously.
+    </p>
+    <p class="mb-4">
+     If you encounter any accessibility barriers while using our site, please let us know:
+    </p>
+    <ul class="list-disc list-inside text-gray-700 mb-4">
+     <li>
+      Email:
+      <a aria-label="info@assistarygroup.com" class="text-blue-600 hover:underline" href="mailto:info@assistarygroup.com">
+       info@assistarygroup.com
+      </a>
+     </li>
+     <li>
+      Phone:
+      <a aria-label="(+254) 11-1691-147" class="text-blue-600 hover:underline" href="tel:+254111691147">
+       (+254) 11-1691-147
+      </a>
+     </li>
+    </ul>
+   </div>
+  </div>
+  <!-- Site Map Modal ------------------------------------------------------------------------------------------------------------>
+  <div class="fixed inset-0 bg-black bg-opacity-60 hidden flex items-center justify-center z-50" id="sitemapModal">
+   <div class="bg-white rounded-lg shadow-xl w-full max-w-2xl max-h-[90vh] overflow-y-auto relative p-6">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-2xl" id="closeSitemap">
+     ×
+    </button>
+    <h2 class="text-2xl font-bold mb-4">
+     Site Map
+    </h2>
+    <ul class="list-disc list-inside text-gray-700 space-y-2">
+     <li>
+      <a aria-label="Home" class="text-blue-600 hover:underline" href="#home">
+       Home
+      </a>
+     </li>
+     <li>
+      <a aria-label="Services" class="text-blue-600 hover:underline" href="#services">
+       Services
+      </a>
+     </li>
+     <li>
+      <a aria-label="About Us" class="text-blue-600 hover:underline" href="#about">
+       About Us
+      </a>
+     </li>
+     <li>
+      <a aria-label="Careers" class="text-blue-600 hover:underline" href="#careers">
+       Careers
+      </a>
+     </li>
+     <li>
+      <a aria-label="Contact" class="text-blue-600 hover:underline" href="#contact">
+       Contact
+      </a>
+     </li>
+     <li>
+      <a aria-label="Privacy Policy" class="text-blue-600 hover:underline" href="#privacy">
+       Privacy Policy
+      </a>
+     </li>
+     <li>
+      <a aria-label="Terms of Service" class="text-blue-600 hover:underline" href="#terms">
+       Terms of Service
+      </a>
+     </li>
+    </ul>
+   </div>
+  </div>
+  <!-- User Agreement Modal ----------------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-60 hidden flex items-center justify-center z-50" id="userAgreementModal">
+   <div class="bg-white rounded-lg shadow-xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative p-6">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-2xl" id="closeUserAgreement">
+     ×
+    </button>
+    <h2 class="text-2xl font-bold mb-4">
+     User Agreement
+    </h2>
+    <p class="mb-4">
+     By using Assistary’s website and services, you agree to comply with our Terms of Service, Privacy Policy, and all applicable laws. You agree not to misuse or attempt unauthorized access to our systems.
+    </p>
+    <p class="mb-4">
+     Continued use of our site constitutes acceptance of this User Agreement. For questions, please contact us at
+     <a aria-label="info@assistarygroup.com" class="text-blue-600 hover:underline" href="mailto:info@assistarygroup.com">
+      info@assistarygroup.com
+     </a>
+     .
+    </p>
+   </div>
+  </div>
+  <!-- Careers Modal --------------------------------------------------------------------------------------------------------------->
+  <div class="fixed inset-0 bg-black bg-opacity-60 hidden flex items-center justify-center z-50" id="careersModal">
+   <div class="bg-white rounded-lg shadow-xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative p-6">
+    <!-- Close Button -->
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-2xl" id="closeCareers">
+     ×
+    </button>
+    <!-- Job Listings -->
+    <div id="jobListings">
+     <h2 class="text-2xl font-bold mb-6">
+      Join Our Team
+     </h2>
+     <!-- Job Card -->
+     <div class="border rounded-lg p-4 mb-4 shadow-sm">
+      <h3 class="text-xl font-semibold">
+       Virtual Assistant
+      </h3>
+      <p class="text-gray-600">
+       Support clients with scheduling, emails, and administrative tasks.
+      </p>
+      <button class="expandJob text-blue-600 hover:underline mt-2">
+       + Read More
+      </button>
+      <div class="hidden fullDescription mt-2 text-gray-700">
+       <strong>
+        Responsibilities
+       </strong>
+       <ul style="list-style-type: square;">
+        <li>
+         Manage and organize calendars, schedule meetings, and coordinate appointments for clients.
+        </li>
+        <li>
+         Handle email management including drafting, responding, and sorting communications.
+        </li>
+        <li>
+         Assist with document preparation, business reports, and presentation materials.
+        </li>
+        <li>
+         Conduct online research and compile data to support decision-making.
+        </li>
+        <li>
+         Provide customer support and act as a point of contact for client inquiries.
+        </li>
+        <li>
+         Manage tasks and projects using tools such as Asana, Monday.com, or Trello.
+        </li>
+        <li>
+         Support bookkeeping tasks using QuickBooks, Zoho, or Bill.com (as needed).
+        </li>
+        <li>
+         Assist in managing social media accounts (posting, scheduling, engagement).
+        </li>
+        <li>
+         Prepare and manage databases, spreadsheets, and CRM entries.
+        </li>
+        <li>
+         Collaborate with the Assistary team to ensure timely delivery of client tasks.
+        </li>
+       </ul>
+       <strong>
+        Qualifications
+       </strong>
+       <ul style="list-style-type: square;">
+        <li>
+         Proven experience as a Virtual Assistant or similar administrative role.
+        </li>
+        <li>
+         Excellent communication skills (written and verbal).
+        </li>
+        <li>
+         Strong organizational and multitasking abilities.
+        </li>
+        <li>
+         Proficiency in productivity tools (Google Workspace, MS Office).
+        </li>
+        <li>
+         Familiarity with platforms such as Zoom, Asana, Zoho, Monday.com, QuickBooks, and Constant Contact.
+        </li>
+        <li>
+         Ability to handle sensitive information with discretion.
+        </li>
+        <li>
+         Self-motivated, proactive, and able to work independently.
+        </li>
+       </ul>
+      </div>
+      <button class="applyBtn mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+       Apply
+      </button>
+     </div>
+     <!-- Another Job Card -->
+     <div class="border rounded-lg p-4 mb-4 shadow-sm">
+      <h3 class="text-xl font-semibold">
+       Data Annotator
+      </h3>
+      <p class="text-gray-600">
+       Help train AI models by tagging and labeling datasets.
+      </p>
+      <button class="expandJob text-blue-600 hover:underline mt-2">
+       + Read More
+      </button>
+      <div class="hidden fullDescription mt-2 text-gray-700">
+       <strong>
+        Responsibilities
+       </strong>
+       <ul style="list-style-type: square;">
+        <li>
+         Label, tag, and annotate text, images, videos, and other datasets according to project guidelines.
+        </li>
+        <li>
+         Ensure accuracy and consistency of annotations across large volumes of data.
+        </li>
+        <li>
+         Collaborate with project managers and QA teams to review, validate, and correct annotations.
+        </li>
+        <li>
+         Follow detailed instructions and maintain project-specific standards.
+        </li>
+        <li>
+         Meet daily/weekly productivity and quality targets.
+        </li>
+        <li>
+         Identify issues or ambiguities in data and raise them with the project lead.
+        </li>
+        <li>
+         Work with annotation tools such as Labelbox, CVAT, SuperAnnotate, or other in-house platforms.
+        </li>
+        <li>
+         Maintain confidentiality and handle sensitive data responsibly.
+        </li>
+       </ul>
+       <strong>
+        Qualifications
+       </strong>
+       <ul style="list-style-type: square;">
+        <li>
+         Previous experience in data annotation, data entry, or related fields is preferred but not mandatory (training provided).
+        </li>
+        <li>
+         Strong attention to detail and ability to follow precise instructions.
+        </li>
+        <li>
+         Good organizational and time management skills.
+        </li>
+        <li>
+         Familiarity with productivity tools like Google Workspace, Excel, or project management platforms.
+        </li>
+        <li>
+         Comfortable working in a fast-paced, deadline-driven environment.
+        </li>
+        <li>
+         Basic technical knowledge and ability to quickly learn new software tools.
+        </li>
+       </ul>
+      </div>
+      <button class="applyBtn mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+       Apply
+      </button>
+     </div>
+     <!-- Job Card number3-->
+     <div class="border rounded-lg p-4 mb-4 shadow-sm">
+      <h3 class="text-xl font-semibold">
+       Content Moderator
+      </h3>
+      <p class="text-gray-600">
+       As a Content Moderator, you will play a vital role in keeping our clients’ online spaces safe, accurate, and user-friendly.
+      </p>
+      <button class="expandJob text-blue-600 hover:underline mt-2">
+       + Read More
+      </button>
+      <div class="hidden fullDescription mt-2 text-gray-700">
+       <strong>
+        Responsibilities
+       </strong>
+       <ul style="list-style-type: square;">
+        <li>
+         Review, screen, and moderate user-generated content (text, images, videos, and other formats) to ensure compliance with community guidelines and policies.
+        </li>
+        <li>
+         Identify and remove inappropriate, offensive, or harmful content.
+        </li>
+        <li>
+         Monitor online platforms to detect spam, abuse, or policy violations.
+        </li>
+        <li>
+         Maintain high accuracy and consistency while meeting daily/weekly targets.
+        </li>
+        <li>
+         Flag, escalate, and document sensitive or complex cases for further review.
+        </li>
+        <li>
+         Collaborate with QA and project teams to refine moderation workflows.
+        </li>
+        <li>
+         Provide feedback to improve content policies and moderation guidelines.
+        </li>
+       </ul>
+       <strong>
+        Qualifications
+       </strong>
+       <ul style="list-style-type: square;">
+        <li>
+         Previous experience in content moderation, data review, or customer support is an advantage but not required (training provided).
+        </li>
+        <li>
+         Strong attention to detail and ability to make quick, sound decisions.
+        </li>
+        <li>
+         Excellent written communication skills.
+        </li>
+        <li>
+         Ability to remain objective and neutral while reviewing sensitive content.
+        </li>
+        <li>
+         Comfortable working with digital tools and online platforms.
+        </li>
+        <li>
+         Ability to work independently and meet deadlines in a remote setup.
+        </li>
+       </ul>
+      </div>
+      <button class="applyBtn mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+       Apply
+      </button>
+     </div>
+    </div>
+    <!-- Application Form -->
+    <div class="hidden" id="applicationForm">
+     <h2 class="text-2xl font-bold mb-6">
+      Apply Now
+     </h2>
+     <form action="https://getform.io/f/axozlxkb" class="space-y-4" enctype="multipart/form-data" id="jobApplicationForm" method="POST">
+      <!-- Job Title (auto-filled) -->
+      <input id="jobTitleInput" name="job_title" type="hidden"/>
+      <div>
+       <label class="block text-gray-700 font-medium">
+        Full Name
+       </label>
+       <input class="w-full border rounded px-3 py-2" name="full_name" required="" type="text"/>
+      </div>
+      <div>
+       <label class="block text-gray-700 font-medium">
+        Email
+       </label>
+       <input class="w-full border rounded px-3 py-2" name="email" required="" type="email"/>
+      </div>
+      <div>
+       <label class="block text-gray-700 font-medium">
+        Cover Letter
+       </label>
+       <textarea class="w-full border rounded px-3 py-2" name="cover_letter" required="" rows="4"></textarea>
+      </div>
+      <div>
+       <label class="block text-gray-700 font-medium">
+        Upload CV
+       </label>
+       <input class="w-full border rounded px-3 py-2" name="cv" required="" type="file"/>
+      </div>
+      <!-- Buttons -->
+      <div class="flex justify-between items-center">
+       <button class="bg-gray-500 hover:bg-gray-600 text-white px-4 py-2 rounded-lg" id="backToJobs" type="button">
+        Back
+       </button>
+       <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg flex items-center justify-center" id="submitApplication" type="submit">
+        <span class="btnText">
+         Submit
+        </span>
+        <span class="loader hidden ml-2 border-2 border-t-2 border-white rounded-full w-4 h-4 animate-spin">
+        </span>
+       </button>
+      </div>
+     </form>
+    </div>
+    <!-- Success Message -->
+    <div class="hidden text-center py-8" id="applicationSuccess">
+     <h3 class="text-xl font-semibold text-green-600 mb-4">
+      🎉 Application Submitted!
+     </h3>
+     <p class="text-gray-700 mb-6">
+      Thank you for applying. Our team will review your application and get back to you soon.
+     </p>
+     <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg" id="backToJobsAfterSuccess">
+      Back to Job Listings
+     </button>
+    </div>
+   </div>
+  </div>
+  <!-- Footer Section ----------------------------------------------------------------------------------------------------------------->
+  <footer class="bg-blue-50 border-t border-gray-200 py-12">
+   <div class="max-w-7xl mx-auto px-6">
+    <!-- Top Footer Links -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-8 text-sm">
+     <div>
+      <h3 class="font-semibold text-gray-900 mb-4">
+       Quick Links
+      </h3>
+      <ul class="space-y-2 text-gray-600">
+       <li>
+        <a aria-label="About Us" class="hover:underline" href="#about">
+         About Us
+        </a>
+       </li>
+       <li>
+        <a aria-label="Services" class="hover:underline" href="#services">
+         Services
+        </a>
+       </li>
+       <li>
+        <a aria-label="Contact Us" class="hover:underline" href="#contact">
+         Contact Us
+        </a>
+       </li>
+       <li>
+        <a aria-label="Get a Quote" class="hover:underline" href="#quote">
+         Get a Quote
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="font-semibold text-gray-900 mb-4">
+       Resources
+      </h3>
+      <ul class="space-y-2 text-gray-600">
+       <li>
+        <a aria-label="FAQ" class="hover:underline" href="#faq">
+         FAQ
+        </a>
+       </li>
+       <li>
+        <button class="hover:underline" data-modal="privacy-modal">
+         Privacy Policy
+        </button>
+       </li>
+       <li>
+        <button class="hover:underline" data-modal="terms-modal">
+         Terms of Service
+        </button>
+       </li>
+       <li>
+        <a aria-label="Careers" class="hover:underline" href="#" id="careersLink">
+         Careers
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="font-semibold text-gray-900 mb-4">
+       Follow Us
+      </h3>
+      <ul class="space-y-2 text-gray-600">
+       <li>
+        <a aria-label="Facebook" class="flex items-center gap-2 hover:underline" href="#">
+         <i class="fab fa-facebook text-blue-600">
+         </i>
+         Facebook
+        </a>
+       </li>
+       <li>
+        <a aria-label="Twitter" class="flex items-center gap-2 hover:underline" href="#">
+         <i class="fab fa-twitter text-sky-500">
+         </i>
+         Twitter
+        </a>
+       </li>
+       <li>
+        <a aria-label="LinkedIn" class="flex items-center gap-2 hover:underline" href="#">
+         <i class="fab fa-linkedin text-blue-700">
+         </i>
+         LinkedIn
+        </a>
+       </li>
+       <li>
+        <a aria-label="Instagram" class="flex items-center gap-2 hover:underline" href="#">
+         <i class="fab fa-instagram text-pink-500">
+         </i>
+         Instagram
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="font-semibold text-gray-900 mb-4">
+       Contact Info
+      </h3>
+      <ul class="space-y-2 text-gray-600">
+       <li>
+        <a aria-label="Email Us" class="hover:underline" href="mailto:info@assistarygroup.com">
+         Email Us
+        </a>
+       </li>
+       <li>
+        <a aria-label="Call Us" class="hover:underline" href="tel:+254111691147">
+         Call Us
+        </a>
+       </li>
+       <li>
+        <a aria-label="Feedback" class="hover:underline" href="#contact">
+         Feedback
+        </a>
+       </li>
+       <li>
+        <button class="hover:underline" data-calendly="">
+         Get Started
+        </button>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="font-semibold text-gray-900 mb-4">
+       Company Info
+      </h3>
+      <ul class="space-y-2 text-gray-600">
+       <li>
+        <a aria-label="Our Mission" class="hover:underline" data-modal="mission-modal" href="javascript:void(0)">
+         Our Mission
+        </a>
+       </li>
+       <li>
+        <a aria-label="Our Vision" class="hover:underline" data-modal="vision-modal" href="javascript:void(0)">
+         Our Vision
+        </a>
+       </li>
+       <li>
+        <a aria-label="Our Values" class="hover:underline" data-modal="values-modal" href="javascript:void(0)">
+         Our Values
+        </a>
+       </li>
+       <li>
+        <a aria-label="Join Us" class="hover:underline" data-signup="" href="javascript:void(0)">
+         Join Us
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="font-semibold text-gray-900 mb-4">
+       Legal
+      </h3>
+      <ul class="space-y-2 text-gray-600">
+       <li>
+        <a aria-label="Accessibility" class="hover:underline" href="#" id="accessibilityLink">
+         Accessibility
+        </a>
+       </li>
+       <li>
+        <a aria-label="Site Map" class="hover:underline" href="#" id="sitemapLink">
+         Site Map
+        </a>
+       </li>
+       <li>
+        <a aria-label="User Agreement" class="hover:underline" href="#" id="userAgreementLink">
+         User Agreement
+        </a>
+       </li>
+       <li>
+        <a aria-label="Contact Us" class="hover:underline" href="#contact">
+         Contact Us
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+    <!-- Bottom Footer --------------------------------------------------------------------->
+    <div class="mt-12 flex flex-col md:flex-row items-center justify-between border-t border-gray-300 pt-6">
+     <a aria-label="" class="flex items-center" href="#">
+      <img alt="Assistary Logo" class="h-10 w-auto" loading="lazy" src="assets/logo3.png"/>
+     </a>
+     <p class="text-sm text-gray-500 mt-4 md:mt-0">
+      © 2025 Assistary. All rights reserved.
+      <br/>
+      Created by Ryan Omondi.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <!-- AOS JS ------------------------------------------------------------------------------->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js">
+  </script>
+  <script>
+   AOS.init({
+      duration: 1000,
+    });
+  </script>
+  <!-- jQuery ---------------------------------------------------------------------------------->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js">
+  </script>
+  <!-- Calendly embed script (place this before </body>) -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/>
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript">
+  </script>
+  <!-- Custom Script ------------------------------------------------------------------------>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
